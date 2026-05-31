@@ -1,0 +1,17 @@
+ {% extends "crm/base.html" %}
+{% block main %}
+
+ <h3> Create homework </h3>
+    <form action="" method="post">
+        {% csrf_token %}
+        
+        {{form}}
+
+        <button type="submit"> Create Course</button>
+        {% if error %}
+            <p style="color: red;">{{error}}</p>
+        {% endif %}
+    </form>
+    <div>
+    </div>
+{% endblock  %}
